@@ -1,0 +1,6 @@
+requests
+pandas
+textblob
+python-dotenv
+matplotlib
+seaborn
